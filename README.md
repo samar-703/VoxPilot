@@ -30,7 +30,7 @@ VoxPilot is an AI-powered voice assistant for YouTube video analysis. It allows 
 - Save analyzed videos to your personal library
 - View and manage saved videos in the sidebar
 - One-click loading of previously saved summaries
-- Voice commands for library management
+- Voice commands for library management too
 
 ### Audio Responses
 
